@@ -1,0 +1,26 @@
+.container {
+  width: 800px;
+  height: 500px;
+  left: 100px;
+  border: 1px solid black; 
+}
+.tabs {
+  display: inline-block;
+  width: 100px;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.active-tab {
+  color: rgb(123, 123, 255);
+  background: black;
+  color: white;
+}
+
+.active-content {
+  color: darkslategrey;
+}
+
+.invisible-content {
+  display: none;
+}
